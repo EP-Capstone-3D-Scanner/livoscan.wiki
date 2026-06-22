@@ -26,13 +26,19 @@ Then log out and log back in so that the change is applied to all new terminal s
 
 Docker containers are given access to run graphical programs by following instructions in the ArchWiki [Docker - ArchWiki: Run graphical programs inside a container](https://wiki.archlinux.org/title/Docker#Run_graphical_programs_inside_a_container)
 
-Run
+```
+mkdir -p ~/.config/autostart
+touch ~/.config/autostart/xhost-docker.desktop
+printf "[Desktop Entry]\nType=Application\nName=Docker Xhost Permission\nExec=xhost +local:docker\nTerminal=false\nNoDisplay=true"
+```
+
+This runs the equivalent of
 
 ```
 xhost +local:docker
 ```
 
-The command has been modified from the ArchWiki to only give access to users in the docker group that was added previously.
+upon startup of the computer.
 
 ### ROS2 Setup
 
