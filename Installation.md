@@ -13,7 +13,13 @@ Run
 
 ```
 sudo pacman -S docker docker-compose docker-buildx
+systemctl enable docker.socket
+systemctl start docker.socket
 ```
+
+docker.socket starts the docker service when docker is first used. This is useful in a desktop environment.
+
+Alternatively docker.service can be enabled so that docker service starts upon booting the computer, but this causes boot up times to increase. This is useful in a desktop-less environment.
 
 To manage Docker as a non-root user without using `sudo`, the user must be added to a docker group as directed by the Docker Docs [Linux post-installation steps for Docker Engine](https://docs.docker.com/engine/install/linux-postinstall/)
 
