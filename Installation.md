@@ -29,7 +29,7 @@ Docker containers are given access to run graphical programs by following instru
 ```
 mkdir -p ~/.config/autostart
 touch ~/.config/autostart/xhost-docker.desktop
-printf "[Desktop Entry]\nType=Application\nName=Docker Xhost Permission\nExec=xhost +local:docker\nTerminal=false\nNoDisplay=true"
+printf "[Desktop Entry]\nType=Application\nName=Docker Xhost Permission\nExec=xhost +local:docker\nTerminal=false\nNoDisplay=true" > ~/.config/autostart/xhost-docker.desktop
 ```
 
 This runs the equivalent of
