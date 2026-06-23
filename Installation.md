@@ -56,3 +56,11 @@ Run
 sudo ufw allow in proto udp to 224.0.0.0/4
 sudo ufw allow in proto udp from 224.0.0.0/4
 ```
+
+### NVIDIA GPU Setup
+
+[Graphics processing unit - ArchWiki](https://wiki.archlinux.org/title/Graphics_processing_unit)
+
+```
+sudo pacman -S nvidia-utils nvidia-open
+```
