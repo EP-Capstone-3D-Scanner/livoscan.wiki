@@ -64,3 +64,14 @@ sudo ufw allow in proto udp from 224.0.0.0/4
 ```
 sudo pacman -S nvidia-utils nvidia-open
 ```
+
+[NVIDIA](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
+
+```
+sudo pacman -S nvidia-container-toolkit
+```
+
+```
+sudo nvidia-ctk runtime configure --runtime=docker
+sudo systemctl restart docker
+```
