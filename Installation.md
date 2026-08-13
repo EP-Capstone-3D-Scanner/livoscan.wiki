@@ -75,3 +75,21 @@ sudo pacman -S nvidia-container-toolkit
 sudo nvidia-ctk runtime configure --runtime=docker
 sudo systemctl restart docker
 ```
+
+### Xephyr Setup
+
+Xephyr is used to allow rviz2 to run smoothly on Arch Linux by creating a sandbox display for the application to run its window in. Without this, rviz2 may cause the display server to freeze.
+
+```
+sudo pacman -S xorg-server-xephyr
+```
+
+Next Openbox will be used as a window manager to run within Xephyr. This allows rviz2 to properly operate.
+
+```
+sudo pacman -S openbox
+```
+
+```
+Xephyr -br -ac -noreset -resizeable -screen 1280x720 :1 & sleep 1 && DISPLAY=:1 openbox
+```
