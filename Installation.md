@@ -1,4 +1,4 @@
-## Ubuntu
+## Jetson Orin Nano
 
 
 
