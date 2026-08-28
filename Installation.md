@@ -93,3 +93,10 @@ sudo pacman -S openbox
 ```
 Xephyr -br -ac -noreset -resizeable -screen 1280x720 :1 & sleep 1 && DISPLAY=:1 openbox
 ```
+
+### QEMU Setup
+
+```
+sudo pacman -S qemu-user-static qemu-user-static-binfmt
+sudo systemctl restart systemd-binfmt.service
+```
