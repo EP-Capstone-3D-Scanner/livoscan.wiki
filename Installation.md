@@ -1,3 +1,25 @@
+## Jetson Agx Orin
+
+# Initial Docker Setup
+
+These were the steps taken for a Jetson that was flashed using NVIDIA SDK Manager with only the Jetson Linux image and nothing else.
+
+According to [Jetson AGX Orin Docker Setup Guide](https://docs.nvidia.com/jetson/agx-orin-devkit/user-guide/latest/setup_docker.html), run the following:
+
+```
+sudo apt-get update
+sudo apt install -y nvidia-container curl
+```
+
+```
+curl https://get.docker.com | sh && sudo systemctl --now enable docker
+sudo nvidia-ctk runtime configure --runtime=docker
+```
+
+```
+sudo systemctl daemon-reload && sudo systemctl restart docker
+```
+
 ## Jetson Orin Nano
 
 
