@@ -1,10 +1,14 @@
 ## Jetson Agx Orin
 
+These were the steps taken for a Jetson that was flashed using NVIDIA SDK Manager with only the Jetson Linux image and nothing else. The Jetpack version used was Jetpack 6.2.3.
+
 # Initial Docker Setup
 
-These were the steps taken for a Jetson that was flashed using NVIDIA SDK Manager with only the Jetson Linux image and nothing else.
-
 According to [Jetson AGX Orin Docker Setup Guide](https://docs.nvidia.com/jetson/agx-orin-devkit/user-guide/latest/setup_docker.html), run the following:
+
+# Finish
+
+Now the Jetson is ready to run LIVOscan. Next, follow the steps outlines in ...
 
 ```
 sudo apt-get update
