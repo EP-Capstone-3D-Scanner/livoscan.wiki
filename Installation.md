@@ -6,10 +6,6 @@ These were the steps taken for a Jetson that was flashed using NVIDIA SDK Manage
 
 According to [Jetson AGX Orin Docker Setup Guide](https://docs.nvidia.com/jetson/agx-orin-devkit/user-guide/latest/setup_docker.html), run the following:
 
-### Finish
-
-Now the Jetson is ready to run LIVOscan. Next, follow the steps outlines in ...
-
 ```
 sudo apt-get update
 sudo apt install -y nvidia-container curl
@@ -23,6 +19,10 @@ sudo nvidia-ctk runtime configure --runtime=docker
 ```
 sudo systemctl daemon-reload && sudo systemctl restart docker
 ```
+
+### Finish
+
+Now the Jetson is ready to run LIVOscan. Next, follow the steps outlines in ...
 
 ## Jetson Orin Nano
 
