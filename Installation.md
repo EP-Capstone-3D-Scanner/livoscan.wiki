@@ -20,6 +20,13 @@ sudo nvidia-ctk runtime configure --runtime=docker
 sudo systemctl daemon-reload && sudo systemctl restart docker
 ```
 
+## Livox Avia Setup
+
+```
+sudo nmcli connection add type ethernet con-name "Livox_Static" ifname eno1 ip4 192.168.1.50/24 gw4 192.168.1.1
+sudo nmcli connection up "Livox_Static"
+```
+
 ### Finish
 
 Now the Jetson is ready to run LIVOscan. Next, follow the steps outlines in ...
