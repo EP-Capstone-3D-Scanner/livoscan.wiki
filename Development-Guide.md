@@ -40,7 +40,7 @@ docker compose exec dev bash
 
 ```
 source install/setup.bash
-ros2 launch zed_wrapper zed_camera.launch.py camera_model:=zed2i
+ros2 launch livoscan camera.py
 ```
 
 ### Terminal 5
