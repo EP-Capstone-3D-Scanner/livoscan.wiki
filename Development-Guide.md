@@ -6,17 +6,17 @@ Once you are connecting to the Jetson through SSH, open up 5 different terminals
 
 ### Terminal 1
 
-```
+```bash
 docker compose up dev
 ```
 
 ### Terminal 2
 
-```
+```bash
 docker compose exec dev bash
 ```
 
-```
+```bash
 source install/setup.bash
 ros2 launch foxglove_bridge foxglove_bridge_launch.xml
 ```
