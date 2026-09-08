@@ -29,7 +29,7 @@ docker compose exec dev bash
 
 ```
 source install/setup.bash
-ros2 launch livoscan lidar.py
+ros2 launch livoscan lidar.launch.py
 ```
 
 ### Terminal 4
@@ -40,7 +40,7 @@ docker compose exec dev bash
 
 ```
 source install/setup.bash
-ros2 launch livoscan camera.py
+ros2 launch livoscan camera.launch.py
 ```
 
 ### Terminal 5
@@ -51,5 +51,5 @@ docker compose exec dev bash
 
 ```
 source install/setup.bash
-
+ros2 launch livoscan livo.launch.py
 ```
